@@ -5,15 +5,15 @@ improve their computer science and data science skills.
 
 #### 👩‍💻 What I'm currently working on
 
+- [WEHI-Education/Workshop-IntroToHPC-Slurm](https://github.com/WEHI-Education/Workshop-IntroToHPC-Slurm) - RCP Training introducing HPC concepts and SLURM (today)
 - [WEHI-Education/Workshop-intermediate-slurm](https://github.com/WEHI-Education/Workshop-intermediate-slurm) - Intermedate Slurm Workshop source code using the Software Carpentry Workbench style. (today)
-- [oxli-bio/oxli](https://github.com/oxli-bio/oxli) - k-mers and the like (3 days ago)
-- [WEHI-Education/Workshop-IntroToHPC-Slurm](https://github.com/WEHI-Education/Workshop-IntroToHPC-Slurm) - RCP Training introducing HPC concepts and SLURM (2 weeks ago)
-- [Adamtaranto/teloclip](https://github.com/Adamtaranto/teloclip) -  A tool for the recovery of unassembled telomeres from soft-clipped read alignments. (1 month ago)
+- [oxli-bio/oxli](https://github.com/oxli-bio/oxli) - k-mers and the like (4 days ago)
+- [Adamtaranto/teloclip](https://github.com/Adamtaranto/teloclip) -  A tool for the recovery of unassembled telomeres from soft-clipped read alignments. (2 months ago)
 - [Adamtaranto/deRIP2](https://github.com/Adamtaranto/deRIP2) - Reconstruct ancestral state sequences of fungal repeat families by correcting for RIP-like mutations. Mask RIP or deamination events from alignments. (2 months ago)
 
 #### 🔭 Latest releases I've contributed to
 
-- [dalofa/telomore](https://github.com/dalofa/telomore) ([v0.3-paper](https://github.com/dalofa/telomore/releases/tag/v0.3-paper), 1 day ago) - A tool for extending linear bacterial (primarily actinomycete) replicons to capture the telomere
+- [dalofa/telomore](https://github.com/dalofa/telomore) ([v0.3-paper](https://github.com/dalofa/telomore/releases/tag/v0.3-paper), 2 days ago) - A tool for extending linear bacterial (primarily actinomycete) replicons to capture the telomere
 - [Adamtaranto/dot-explorer](https://github.com/Adamtaranto/dot-explorer) ([v0.2.1](https://github.com/Adamtaranto/dot-explorer/releases/tag/v0.2.1), 3 months ago) - A Python library for making fast dot-plot comparisons of DNA sequences powered by Rust
 - [Adamtaranto/TIRmite](https://github.com/Adamtaranto/TIRmite) ([v1.5.0](https://github.com/Adamtaranto/TIRmite/releases/tag/v1.5.0), 4 months ago) - Annotation of cryptic transposon variants using Hidden Markov Models to detect conserved terminal features.
 - [Adamtaranto/teloclip](https://github.com/Adamtaranto/teloclip) ([v0.4.0](https://github.com/Adamtaranto/teloclip/releases/tag/v0.4.0), 4 months ago) -  A tool for the recovery of unassembled telomeres from soft-clipped read alignments.
